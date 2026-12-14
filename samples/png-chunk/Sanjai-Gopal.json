@@ -1,0 +1,6 @@
+﻿{
+  "technique": "png-chunk",
+  "tool": "exiftool / strings",
+  "password": null,
+  "flag": "TARTARUS{abyss_chunk_signal_26}"
+}
